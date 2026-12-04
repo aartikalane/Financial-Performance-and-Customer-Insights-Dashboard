@@ -296,3 +296,30 @@ DIVIDE(
 ```
 
 
+## 9. Key Business Insights & Recommendation
+
+Based on the analysis, the following business insights were identified:
+1.  The Standard customer segment has the largest customer base with 603 customers and contributes the highest total transaction amount of £61M, making it the primary driver of overall transaction activity and revenue.
+2.	Online based transactions account for the majority of transaction volume, indicating that customers prefer online payments as their primary method for conducting financial transactions.
+3.	Customers aged 46-55 contributed the highest transaction volume of 228.
+4.	Cardiff leads in customer count with 113 customers, followed by Newcastle(109), Glasgow(105), and Liverpool(102). However, transaction activity is significantly higher in Cardiff(6.8M) and Newcastle(5.8M), while Glasgow(5.4M) and Liverpool(5.2M) generate lower transaction volumes despite their sizeable customer bases.
+5.	Luxury is the top-performing category with £17.1M in transaction amount, followed by Bills (16.9M) and Travel (16.7M), making them the largest contributors to overall transaction value.
+6.	Revenue growth fluctuates over time, with negative growth periods in months May, Nov, Apr, Jun, Feb and Sep indicating a decline in revenue compared to the previous month and signaling potential opportunities for performance improvement.
+7.	The months Jan, Oct, Mar, Aug, Nov and Sep shows negative cash flows. Periods of negative net cash flow indicate that withdrawals exceeded deposits, resulting in a greater outflow of funds than inflows during those months. This may reflect increased customer spending, withdrawals, or transfer activity.
+
+
+
+### Business Recommendations
+
+1.	Focus on retaining Standard customers through loyalty programs and personalized offerings. Introduce targeted campaigns to encourage Standard customers to upgrade to Premium or VIP segments.
+2.	Develop targeted financial products and services for age group 46-55. Strengthen customer retention strategies to maximize the lifetime value of this high-activity segment.
+3.	Investigate the factors contributing to stronger customer engagement in Cardiff and Newcastle. Focus on increasing transaction activity in lower-performing cities through targeted promotions and localized marketing efforts.
+4.	Create tailored offers and rewards programs for high-spending categories such as luxury, Bills and Travels. Monitor spending patterns to identify emerging trends and opportunities for revenue growth.
+5.	Investigate the underlying causes of declining revenue during May, Nov, Apr, Jun, Feb and Sep months. Monitor revenue trends proactively to mitigate future declines and improve business stability.
+6.	Monitor cash flow trends regularly to identify potential liquidity risks. Analyze withdrawal patterns to understand customer behavior and reduce periods of sustained cash outflows.
+
+
+
+## 10. Project Conclusion
+
+This project showcases how Power BI can be utilized to convert financial and customer data into actionable business insights. By leveraging data transformation, DAX measures, interactive visualizations, and analytical techniques, the project uncovers key metrics and the resulting dashboard offers a comprehensive view of business performance, enabling informed and data-driven decision-making. The business should prioritize customer retention, expand digital banking adoption, enhance engagement in lower-performing regions, and optimize high-value spending categories while closely monitoring revenue growth and cash flow trends to ensure sustainable financial performance.
